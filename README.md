@@ -40,7 +40,7 @@ The application features a split-panel design with request configuration on the 
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/flask-postman.git
+   git clone https://github.com/ponaalagar/flask_postman.git
    cd flask-postman
    ```
 
@@ -182,9 +182,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📧 Contact
 
-Your Name - [@yourtwitter](https://twitter.com/yourtwitter)
+PONAALAGAR O K : ponaalagarok@gmail.com
 
-Project Link: [https://github.com/yourusername/flask-postman](https://github.com/yourusername/flask-postman)
+Project Link: https://github.com/ponaalagar/flask_postman.git
 
 ## 🐛 Known Issues
 
@@ -204,3 +204,4 @@ Project Link: [https://github.com/yourusername/flask-postman](https://github.com
 ---
 
 **Made with ❤️ using Flask and JavaScript**
+
